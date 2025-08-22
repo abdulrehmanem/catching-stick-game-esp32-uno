@@ -1,0 +1,20 @@
+{
+	"folders": [
+		{
+			"path": "../../../../../../Downloads/New folder (3)"
+		},
+		{
+			"name": "addressable_led",
+			"path": "../../addressable_led"
+		},
+		{
+			"name": "catching stick game",
+			"path": "../../catching stick game"
+		},
+		{
+			"name": "servo",
+			"path": ".."
+		}
+	],
+	"settings": {}
+}
